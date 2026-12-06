@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://starsofeurope.site/sitemap.xml
